@@ -1,0 +1,29 @@
+# Matthew Inthavong - Full-Stack Software Engineer & Data Analyst Portfolio 🚀
+
+**Live Portfolio:** [matt-inthavong-portfolio.streamlit.app](https://matt-inthavong-portfolio.streamlit.app/)
+
+Welcome to the repository for my professional portfolio. This application is built with Python and Streamlit to provide a live look at my technical architecture, data analytics capabilities, and full-stack SaaS products. It is designed to demonstrate clean backend logic, high-performance execution, and mission-critical solutions.
+
+## 🛠️ Technical Stack
+- **Languages:** Python, SQL, R, TypeScript
+- **Frameworks:** Next.js, Node.js, Streamlit, Tailwind CSS
+- **Data Tools:** Power BI, Databricks, REST APIs
+
+## 🚀 Featured Projects
+- **IceBreaker:** Co-Founder & Lead Developer of an AI-powered application featuring GPT compatibility scoring and a real-time messaging architecture.
+- **SnapAPI & OutreachAI:** Full-stack SaaS tools for live JSON-to-REST API conversion and automated cold-email workflows using the Anthropic API and Stripe.
+- **Automotive Market Analytics:** A comprehensive data capstone executing an analysis pipeline on complex automotive market trends using Python and SQL.
+- **CS2SkinWatcher:** A specialized digital asset tracker monitoring real-time price trends in the Counter-Strike 2 market.
+
+## 🎓 Academic Background
+- **Master of Applied Business Analytics** | University of Arkansas
+- **B.S. Information Systems, Data Analytics** | University of Arkansas
+
+## 💻 Running the Portfolio Locally
+
+If you'd like to run this application on your local machine:
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/Matt-10z/matt-portfolio.git](https://github.com/Matt-10z/matt-portfolio.git)
+   cd matt-portfolio
